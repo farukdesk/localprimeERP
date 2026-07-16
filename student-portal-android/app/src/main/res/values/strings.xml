@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PU Student Portal</string>
+
+    <!-- Branding -->
+    <string name="university_name">Prime University</string>
+    <string name="student_portal">STUDENT PORTAL</string>
+
+    <!-- Login -->
+    <string name="sign_in_title">Sign in to your account</string>
+    <string name="sign_in_subtitle">Use your student portal credentials.</string>
+    <string name="hint_login">Student ID or Username</string>
+    <string name="hint_password">Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="required">Required</string>
+    <string name="offline_message">No internet connection.</string>
+    <string name="offline_banner">You are offline – data may be outdated.</string>
+    <string name="copyright">© %1$s Prime University\nAll rights reserved.</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_notices">Notices</string>
+    <string name="tab_finances">Finances</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_back">Welcome back, 👋</string>
+    <string name="student">Student</string>
+    <string name="stat_notices">Notices</string>
+    <string name="stat_outstanding">Outstanding</string>
+    <string name="recent_notices">Recent Notices</string>
+    <string name="no_recent_notices">No recent notices.</string>
+
+    <!-- Notices -->
+    <string name="seg_university">University</string>
+    <string name="seg_department">Department</string>
+    <string name="no_notices">No notices yet.</string>
+    <string name="label_university">University</string>
+    <string name="download_attachment">Download Attachment</string>
+
+    <!-- Finances -->
+    <string name="my_finances">My Finances</string>
+    <string name="fee_summary">Fee Summary</string>
+    <string name="total_due">Total Due</string>
+    <string name="paid">Paid</string>
+    <string name="outstanding">Outstanding</string>
+    <string name="semester_breakdown">Semester Breakdown</string>
+    <string name="fee_schedule_breakdown">Fee Schedule &amp; Outstanding Balance</string>
+    <string name="fee_type">Fee Type</string>
+    <string name="due_as_of_today">Due as of today</string>
+    <string name="due_as_of_today_dated">Due as of today (%1$s)</string>
+    <string name="payment_history">Payment History</string>
+    <string name="cleared">Cleared</string>
+    <string name="fee_payment">Fee Payment</string>
+    <string name="no_fee_package">No fee package has been assigned to your account yet. Please contact the Accounts Office.</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="academic_information">Academic Information</string>
+    <string name="contact_information">Contact Information</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_status">Status</string>
+    <string name="label_department">Department</string>
+    <string name="label_program">Program</string>
+    <string name="label_batch">Batch</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="account">Account</string>
+    <string name="about_section">About</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="about">About</string>
+    <string name="about_version">PU Student Portal v%1$s</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_out_confirm">Are you sure you want to sign out?</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Generic -->
+    <string name="retry">Retry</string>
+    <string name="dash">—</string>
+    <string name="settings_desc">Settings</string>
+
+    <!-- Dashboard menu sections -->
+    <string name="section_academic">Academic</string>
+    <string name="section_examination">Examination</string>
+    <string name="section_campus">Campus</string>
+    <string name="section_profile">Profile</string>
+    <string name="section_settings">Settings</string>
+    <string name="section_finances">Finances</string>
+    <string name="quick_access">Quick Access</string>
+
+    <!-- Academic -->
+    <string name="feat_registered_courses">Registered Courses</string>
+    <string name="feat_course_registration">Course Registration</string>
+    <string name="feat_course_modules">Course Modules</string>
+
+    <!-- Examination -->
+    <string name="feat_results">Results</string>
+    <string name="feat_results_desc">Semester-wise &amp; course-wise</string>
+    <string name="feat_exam_schedule">Exam Schedule</string>
+    <string name="feat_seat_plan">Seat Plan</string>
+    <string name="feat_admit_card">Admit Card</string>
+    <string name="feat_transcript">Transcript (Unofficial)</string>
+
+    <!-- Campus -->
+    <string name="feat_notices">Notices</string>
+    <string name="feat_academic_calendar">Academic Calendar</string>
+    <string name="feat_events">Events</string>
+    <string name="feat_holiday_list">Holiday List</string>
+    <string name="feat_class_schedule">Class Schedule</string>
+    <string name="feat_overall_attendance">Overall Attendance</string>
+    <string name="feat_daily_attendance">Daily Attendance</string>
+
+    <!-- Profile -->
+    <string name="feat_student_profile">Student Profile</string>
+    <string name="feat_id_card">ID Card (Digital QR)</string>
+    <string name="feat_emergency_contact">Emergency Contact</string>
+
+    <!-- Settings menu -->
+    <string name="feat_password_change">Password Change</string>
+    <string name="feat_settings">Settings</string>
+    <string name="feat_theme">Dark / Light Mode</string>
+
+    <!-- Finances -->
+    <string name="feat_due_today">Due as of today</string>
+    <string name="feat_total_paid">Total paid as of today</string>
+    <string name="feat_transaction_history">Transaction history</string>
+
+    <!-- Feature detail (coming soon) -->
+    <string name="coming_soon">Coming soon</string>
+    <string name="coming_soon_body">This feature is on the way. We\'re bringing it to your student portal shortly — check back after the next update.</string>
+
+    <!-- Theme picker -->
+    <string name="theme_dialog_title">Appearance</string>
+    <string name="theme_system">Use system default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- ID card -->
+    <string name="id_card_title">Student ID Card</string>
+    <string name="id_card_scan_hint">Scan to verify identity</string>
+    <string name="id_card_valid">Valid student ID · Prime University</string>
+
+    <!-- Push notifications -->
+    <string name="notification_channel_name">Announcements</string>
+    <string name="notification_channel_desc">Push notifications published from the university admin panel.</string>
+    <string name="notification_open_link">Open</string>
+</resources>
